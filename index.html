@@ -4,453 +4,1214 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sabarinathan K | Software Developer Portfolio</title>
+    <title>Sabarinathan K | Full-Stack & Mobile Developer</title>
     <meta name="description"
-        content="Portfolio of Sabarinathan K, Software Developer specializing in React, React Native, TypeScript, PHP, NodeJS, and fintech solutions.">
+        content="Portfolio of Sabarinathan K, Full-Stack Developer specializing in React, React Native, TypeScript, Node.js, PHP, and MySQL. Fintech and enterprise HR systems engineer.">
+    <meta name="keywords" content="Sabarinathan K, Full-Stack Developer, React Developer, React Native, TypeScript, Node.js, PHP, Fintech, SquareNow, KeyHR">
+    <meta name="author" content="Sabarinathan K">
+
+    <!-- Open Graph / Meta -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sabarinathan K | Full-Stack & Mobile Developer">
+    <meta property="og:description" content="1.6+ years shipping production web and mobile apps in fintech & HR technology. Sole creator of KeyHR; Scrum Master & migration engineer.">
+    <meta property="og:image" content="assets/profile.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="Portfolio.css">
     <script src="Portfolio.js" defer></script>
 </head>
 
 <body>
+    <!-- Background Ambient Lighting Mesh -->
+    <div class="ambient-glow glow-1" aria-hidden="true"></div>
+    <div class="ambient-glow glow-2" aria-hidden="true"></div>
+    <div class="ambient-glow glow-3" aria-hidden="true"></div>
 
     <!-- Header Navigation -->
-    <header>
+    <header id="main-header">
         <div class="nav-container">
-            <a href="#" class="logo">
-                Sabarinathan K<span class="logo-dot"></span>
+            <a href="#home" class="logo" aria-label="Sabarinathan K Home">
+                <span class="logo-symbol">&lt;S/&gt;</span>
+                <span class="logo-text">Sabarinathan<span class="logo-accent">.K</span></span>
+                <span class="status-indicator" title="Available for opportunities"></span>
             </a>
-            <nav class="nav-header">
-                <a href="#home">Home</a>
-                <a href="#skills">Skills</a>
-                <a href="#experience">Experience</a>
-                <a href="#projects">Projects</a>
-                <a href="#education">Education</a>
-                <a href="#contact">Contact</a>
+
+            <!-- Desktop Navigation -->
+            <nav class="nav-header" id="nav-menu" aria-label="Main Navigation">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
             </nav>
-            <a href="https://github.com/sabarinathan-k-26" target="_blank" rel="noopener noreferrer"
-                class="github-btn">GitHub</a>
+
+            <!-- Nav Actions -->
+            <div class="nav-actions">
+                <a href="Sabarinathan_K_Resume.pdf" download="Sabarinathan_K_Resume.pdf" class="btn btn-outline btn-sm resume-nav-btn" target="_blank" rel="noopener noreferrer">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                    <span>Resume</span>
+                </a>
+                <a href="https://github.com/sabarinathan-k-26" target="_blank" rel="noopener noreferrer" class="github-btn" aria-label="GitHub Profile">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+                    </svg>
+                    <span>GitHub</span>
+                </a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
         </div>
     </header>
 
-    <!-- Main Content Container -->
+    <!-- Main Content -->
     <main>
         <!-- Hero Section -->
-        <section id="home">
-            <article class="hero-article">
-                <div class="profile-container">
-                    <div class="profile-glow-ring"></div>
-                    <img src="assets/profile.png" alt="Sabarinathan K Profile" class="profile-img">
+        <section id="home" class="hero-section">
+            <div class="hero-container">
+                <!-- Profile Image & Interactive Visual Area -->
+                <div class="hero-visual">
+                    <div class="profile-wrapper">
+                        <div class="profile-glow-ring"></div>
+                        <div class="profile-glow-ring-2"></div>
+                        <div class="profile-img-container">
+                            <img src="assets/profile.png" alt="Sabarinathan K - Full-Stack Developer" class="profile-img">
+                        </div>
+
+                        <!-- Floating Badges -->
+                        <div class="floating-badge badge-top-right">
+                            <span class="badge-icon react-icon">⚛️</span>
+                            <div class="badge-text">
+                                <span class="badge-title">React & Native</span>
+                                <span class="badge-sub">Web & Mobile</span>
+                            </div>
+                        </div>
+
+                        <div class="floating-badge badge-bottom-left">
+                            <span class="badge-icon node-icon">🚀</span>
+                            <div class="badge-text">
+                                <span class="badge-title">TypeScript & Node</span>
+                                <span class="badge-sub">Scalable APIs</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
+
+                <!-- Hero Content -->
                 <div class="hero-content">
-                    <h1 class="hero-title"><span id="role-text" class="role-text-fade">Full Stack
-                            <span>Developer</span></span><span class="typewriter-cursor">|</span></h1>
+                    <div class="hero-status-pill">
+                        <span class="pulse-dot"></span>
+                        <span>Available for Full-Stack &amp; Frontend Roles</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        <span class="hero-greeting">Hi, I'm</span>
+                        <span class="hero-name">Sabarinathan K</span>
+                        <div class="hero-dynamic-role">
+                            <span id="role-text" class="role-text">Full-Stack Developer</span>
+                            <span class="typewriter-cursor">|</span>
+                        </div>
+                    </h1>
+
                     <p class="hero-desc">
-                        Software Developer with experience in building scalable web and mobile applications using
-                        React, React Native, TypeScript, and PHP. Specialized in fintech systems, including loan
-                        management and customer onboarding workflows. Demonstrated full-stack capability by
-                        independently architecting KeyHR, a comprehensive workforce management solution featuring
-                        real-time employee geolocation tracking, dynamic dashboards, and automated payroll modules.
-                        Strong in performance optimization, API integration, and delivering user-centric solutions from
-                        the ground up.
+                        Full-Stack Developer with <strong>1.6+ years</strong> of experience building and shipping high-performance web and mobile applications in <strong>Fintech</strong> and <strong>HR Technology</strong>. Proficient across <strong>React, React Native, TypeScript, Node.js, PHP, Java, Spring Boot, and MySQL</strong>. Delivered the complete <strong>KeyHR</strong> enterprise suite as sole developer in 3 months; served as Scrum Master and migration engineer for large-scale enterprise platforms.
                     </p>
+
+                    <!-- Quick Location & Contact Chips -->
+                    <div class="hero-info-chips">
+                        <div class="info-chip">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>Pudukkottai, Tamil Nadu, India</span>
+                        </div>
+                        <div class="info-chip">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                            </svg>
+                            <span>sabarisrgreen2610@gmail.com</span>
+                        </div>
+                        <div class="info-chip">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <span>+91 95971 96473</span>
+                        </div>
+                    </div>
+
+                    <!-- Call To Action Buttons -->
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View Projects</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                        <a href="Sabarinathan_K_Resume.pdf" download="Sabarinathan_K_Resume.pdf" class="btn btn-secondary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                            <span>Download CV</span>
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <span>Let's Talk</span>
+                        </a>
+                    </div>
+
+                    <!-- Key Metric Highlights -->
+                    <div class="hero-metrics">
+                        <div class="metric-card">
+                            <span class="metric-num">1.6+</span>
+                            <span class="metric-label">Years Pro Experience</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="metric-num">3 Mos</span>
+                            <span class="metric-label">Solo Product Delivery</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="metric-num">80%</span>
+                            <span class="metric-label">Manual Effort Cut</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="metric-num">5+</span>
+                            <span class="metric-label">Production Apps &amp; Modules</span>
+                        </div>
+                    </div>
                 </div>
-            </article>
+            </div>
         </section>
 
-        <!-- Skills Section -->
-        <section id="skills">
-            <h2 class="section-title">SKILLS</h2>
-            <div class="skills-container">
-                <!-- Marquee Track 1 (Left to Right) -->
+        <!-- About Summary Section -->
+        <section id="about" class="about-section">
+            <div class="section-header">
+                <span class="section-tag">BACKGROUND</span>
+                <h2 class="section-title">Professional Summary</h2>
+                <div class="title-bar"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card main-summary-card">
+                    <div class="about-card-badge">Full-Stack Capability</div>
+                    <h3 class="about-heading">Architecting &amp; Shipping High-Impact Software</h3>
+                    <p class="about-paragraph">
+                        I am a Full-Stack Developer with hands-on expertise building production web and cross-platform mobile solutions in highly regulated, high-velocity environments such as <strong>Fintech</strong> and <strong>Enterprise HR</strong>.
+                    </p>
+                    <p class="about-paragraph">
+                        My background ranges from solo end-to-end architecture—taking <strong>KeyHR</strong> from database modeling and REST APIs to production React web and React Native mobile clients in 3 months—to functioning as <strong>Scrum Master</strong> and lead engineer migrating legacy AngularJS apps to high-performance, type-safe React &amp; TypeScript architectures.
+                    </p>
+                    <div class="summary-key-points">
+                        <div class="key-point-item">
+                            <span class="check-icon">✓</span>
+                            <span><strong>Solo Full-Stack Ownership:</strong> Schema design, REST API engineering, mobile app development &amp; cloud deployment.</span>
+                        </div>
+                        <div class="key-point-item">
+                            <span class="check-icon">✓</span>
+                            <span><strong>Fintech Loan Workflows:</strong> Auto, MFI, Gold, Business loans &amp; Savings platforms handling real-world transactions.</span>
+                        </div>
+                        <div class="key-point-item">
+                            <span class="check-icon">✓</span>
+                            <span><strong>Enterprise Security:</strong> JWT payload and response encryption, salted password hashing, and active PortSwigger Web Security training.</span>
+                        </div>
+                        <div class="key-point-item">
+                            <span class="check-icon">✓</span>
+                            <span><strong>Agile Leadership:</strong> Jira sprint management, velocity tracking, QA cycle coordination, and cross-functional team delivery.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-sidebar">
+                    <div class="info-card">
+                        <h4 class="info-card-title">Core Competencies</h4>
+                        <ul class="info-list">
+                            <li><span class="dot"></span> Cross-Platform Mobile (React Native / Expo)</li>
+                            <li><span class="dot"></span> Modern React, Redux &amp; TypeScript</li>
+                            <li><span class="dot"></span> Backend Services (Node.js, Express, PHP)</li>
+                            <li><span class="dot"></span> Relational Databases (MySQL, PostgreSQL)</li>
+                            <li><span class="dot"></span> RESTful API Design, JWT Payload Encryption</li>
+                            <li><span class="dot"></span> Database Schema Design &amp; Query Indexing</li>
+                            <li><span class="dot"></span> Geolocation Tracking &amp; Dashboard Analytics</li>
+                            <li><span class="dot"></span> Scrum Master &amp; Agile Sprint Execution</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card highlight-card">
+                        <h4 class="info-card-title">Quick Facts</h4>
+                        <div class="quick-facts-list">
+                            <div class="fact-row">
+                                <span class="fact-label">Location:</span>
+                                <span class="fact-val">Pudukkottai, Tamil Nadu, India</span>
+                            </div>
+                            <div class="fact-row">
+                                <span class="fact-label">Primary Stack:</span>
+                                <span class="fact-val">React, React Native, Node, PHP, Java, Spring Boot, MySQL</span>
+                            </div>
+                            <div class="fact-row">
+                                <span class="fact-label">Degree:</span>
+                                <span class="fact-val">B.E. (CGPA: 7.80)</span>
+                            </div>
+                            <div class="fact-row">
+                                <span class="fact-label">Availability:</span>
+                                <span class="fact-val status-green">Ready to Join</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="section-header">
+                <span class="section-tag">CAPABILITIES</span>
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="title-bar"></div>
+                <p class="section-subtitle">Categorized breakdown of technical stack, libraries, databases, and engineering tools.</p>
+            </div>
+
+            <!-- Categorized Skills Grid -->
+            <div class="skills-categories-grid">
+                <!-- Frontend -->
+                <div class="skill-category-card">
+                    <div class="category-icon-box frontend-color">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                    </div>
+                    <h3 class="category-title">Frontend Architecture</h3>
+                    <p class="category-desc">Modern, responsive, and accessible client-side engineering.</p>
+                    <div class="skill-chips-group">
+                        <span class="skill-badge primary">React.js</span>
+                        <span class="skill-badge primary">TypeScript</span>
+                        <span class="skill-badge">AngularJS</span>
+                        <span class="skill-badge">Redux</span>
+                        <span class="skill-badge">HTML5</span>
+                        <span class="skill-badge">CSS3</span>
+                        <span class="skill-badge">Bootstrap</span>
+                        <span class="skill-badge">JavaScript (ES6+)</span>
+                        <span class="skill-badge">Responsive UI</span>
+                    </div>
+                </div>
+
+                <!-- Mobile -->
+                <div class="skill-category-card">
+                    <div class="category-icon-box mobile-color">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                            <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                        </svg>
+                    </div>
+                    <h3 class="category-title">Mobile Engineering</h3>
+                    <p class="category-desc">Cross-platform mobile applications for iOS and Android.</p>
+                    <div class="skill-chips-group">
+                        <span class="skill-badge primary">React Native</span>
+                        <span class="skill-badge primary">Expo</span>
+                        <span class="skill-badge">iOS &amp; Android QA</span>
+                        <span class="skill-badge">Location APIs</span>
+                        <span class="skill-badge">Real-Time GPS Tracking</span>
+                        <span class="skill-badge">Mobile Navigation</span>
+                        <span class="skill-badge">Play Store Release</span>
+                    </div>
+                </div>
+
+                <!-- Backend & APIs -->
+                <div class="skill-category-card">
+                    <div class="category-icon-box backend-color">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                            <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                            <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                            <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                        </svg>
+                    </div>
+                    <h3 class="category-title">Backend &amp; REST APIs</h3>
+                    <p class="category-desc">High-throughput server logic, API design, and modular microservices.</p>
+                    <div class="skill-chips-group">
+                        <span class="skill-badge primary">Node.js</span>
+                        <span class="skill-badge primary">Express.js</span>
+                        <span class="skill-badge primary">Java &amp; Spring Boot</span>
+                        <span class="skill-badge">PHP (Fat-Free Framework)</span>
+                        <span class="skill-badge">Core Java &amp; OOP</span>
+                        <span class="skill-badge">RESTful API Design</span>
+                        <span class="skill-badge">API Optimization</span>
+                        <span class="skill-badge">Middleware Design</span>
+                    </div>
+                </div>
+
+                <!-- Databases & Optimization -->
+                <div class="skill-category-card">
+                    <div class="category-icon-box db-color">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                        </svg>
+                    </div>
+                    <h3 class="category-title">Databases &amp; Architecture</h3>
+                    <p class="category-desc">Relational schemas, query profiling, indexing, and data integrity.</p>
+                    <div class="skill-chips-group">
+                        <span class="skill-badge primary">MySQL</span>
+                        <span class="skill-badge primary">PostgreSQL</span>
+                        <span class="skill-badge">Schema Design</span>
+                        <span class="skill-badge">Complex SQL Queries</span>
+                        <span class="skill-badge">Index Optimization</span>
+                        <span class="skill-badge">Relational Modeling</span>
+                        <span class="skill-badge">Query Profiling</span>
+                    </div>
+                </div>
+
+                <!-- Security & Testing -->
+                <div class="skill-category-card">
+                    <div class="category-icon-box security-color">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="category-title">Security &amp; Testing</h3>
+                    <p class="category-desc">Protection against vulnerabilities, API payload security, and QA.</p>
+                    <div class="skill-chips-group">
+                        <span class="skill-badge primary">JWT Encryption</span>
+                        <span class="skill-badge primary">Payload &amp; Response Security</span>
+                        <span class="skill-badge">Password Hashing</span>
+                        <span class="skill-badge">Axios Interceptors</span>
+                        <span class="skill-badge">Web Security (PortSwigger)</span>
+                        <span class="skill-badge">Unit &amp; Integration Testing</span>
+                        <span class="skill-badge">Cross-Platform QA</span>
+                    </div>
+                </div>
+
+                <!-- Tools & Agile Workflow -->
+                <div class="skill-category-card">
+                    <div class="category-icon-box tools-color">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="category-title">Tools &amp; Agile Practices</h3>
+                    <p class="category-desc">Version control, sprint management, and AI-augmented developer tooling.</p>
+                    <div class="skill-chips-group">
+                        <span class="skill-badge primary">Git &amp; Bitbucket</span>
+                        <span class="skill-badge primary">Linux</span>
+                        <span class="skill-badge">Jira (Sprint / Scrum)</span>
+                        <span class="skill-badge">npm &amp; Yarn</span>
+                        <span class="skill-badge">Gulp</span>
+                        <span class="skill-badge">cURL</span>
+                        <span class="skill-badge">Cursor</span>
+                        <span class="skill-badge">Claude</span>
+                        <span class="skill-badge">Antigravity</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dynamic Skill Marquee (Visual Polish) -->
+            <div class="skills-marquee-container">
                 <div class="marquee-track-wrapper">
                     <div class="marquee-inner" id="track-1">
-                        <!-- Group 1 -->
-                        <div class="skill-tag"><span class="skill-dot"></span>HTML</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>CSS</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Bootstrap</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>JavaScript</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>PHP</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>NodeJS</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Express.js</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>TypeScript</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>React</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>MySQL</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>PostgreSQL</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Expo</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>React Native</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>AngularJS</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Redux</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Git</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Jira</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Bitbucket</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Yarn</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Gulp</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>cURL</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Solo Ownership</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Cross-functional Collaboration</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Fast Learner</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Analytical Thinking</div>
-                        <!-- Duplicated for Infinite Scroll -->
-                        <div class="skill-tag"><span class="skill-dot"></span>HTML</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>CSS</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Bootstrap</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>JavaScript</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>PHP</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>NodeJS</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Express.js</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>TypeScript</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>React</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>MySQL</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>PostgreSQL</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Expo</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>React Native</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>AngularJS</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Redux</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Git</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Jira</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Bitbucket</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Yarn</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Gulp</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>cURL</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Solo Ownership</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Cross-functional Collaboration</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Fast Learner</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Analytical Thinking</div>
-                    </div>
-                </div>
-
-                <!-- Marquee Track 2 (Right to Left) -->
-                <div class="marquee-track-wrapper">
-                    <div class="marquee-inner reverse" id="track-2">
-                        <!-- Group 2 -->
-                        <div class="skill-tag"><span class="skill-dot"></span>HTML</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>CSS</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Bootstrap</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>JavaScript</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>PHP</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>NodeJS</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Express.js</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>TypeScript</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>React</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>MySQL</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>PostgreSQL</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Expo</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>React Native</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>AngularJS</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Redux</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Git</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Jira</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Bitbucket</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Yarn</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Gulp</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>cURL</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Solo Ownership</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Cross-functional Collaboration</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Fast Learner</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Analytical Thinking</div>
-                        <!-- Duplicated for Infinite Scroll -->
-                        <div class="skill-tag"><span class="skill-dot"></span>HTML</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>CSS</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Bootstrap</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>JavaScript</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>PHP</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>NodeJS</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Express.js</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>TypeScript</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>React</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>MySQL</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>PostgreSQL</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Expo</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>React Native</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>AngularJS</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Redux</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Git</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Jira</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Bitbucket</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Yarn</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Gulp</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>cURL</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Solo Ownership</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Cross-functional Collaboration</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Fast Learner</div>
-                        <div class="skill-tag"><span class="skill-dot"></span>Analytical Thinking</div>
+                        <span class="marquee-item">⚛️ React.js</span>
+                        <span class="marquee-item">📱 React Native</span>
+                        <span class="marquee-item">🔷 TypeScript</span>
+                        <span class="marquee-item">🟢 Node.js</span>
+                        <span class="marquee-item">☕ Java &amp; Spring Boot</span>
+                        <span class="marquee-item">⚡ Express.js</span>
+                        <span class="marquee-item">🐘 PHP (Fat-Free)</span>
+                        <span class="marquee-item">🐬 MySQL</span>
+                        <span class="marquee-item">🐘 PostgreSQL</span>
+                        <span class="marquee-item">🔒 JWT Encryption</span>
+                        <span class="marquee-item">📦 Redux</span>
+                        <span class="marquee-item">🚀 Expo</span>
+                        <span class="marquee-item">🎯 Agile / Scrum</span>
+                        <span class="marquee-item">🐧 Linux</span>
+                        <span class="marquee-item">🛡️ PortSwigger Security</span>
+                        <!-- Duplicate for seamless loop -->
+                        <span class="marquee-item">⚛️ React.js</span>
+                        <span class="marquee-item">📱 React Native</span>
+                        <span class="marquee-item">🔷 TypeScript</span>
+                        <span class="marquee-item">🟢 Node.js</span>
+                        <span class="marquee-item">☕ Java &amp; Spring Boot</span>
+                        <span class="marquee-item">⚡ Express.js</span>
+                        <span class="marquee-item">🐘 PHP (Fat-Free)</span>
+                        <span class="marquee-item">🐬 MySQL</span>
+                        <span class="marquee-item">🐘 PostgreSQL</span>
+                        <span class="marquee-item">🔒 JWT Encryption</span>
+                        <span class="marquee-item">📦 Redux</span>
+                        <span class="marquee-item">🚀 Expo</span>
+                        <span class="marquee-item">🎯 Agile / Scrum</span>
+                        <span class="marquee-item">🐧 Linux</span>
+                        <span class="marquee-item">🛡️ PortSwigger Security</span>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Experience Section -->
-        <section id="experience">
-            <h2 class="section-title">EXPERIENCE</h2>
-            <div class="experience-container">
-                <div class="company-card">
-                    <div class="company-header">
-                        <div class="company-logo-area">
-                            <div class="company-logo-placeholder">KK</div>
-                            <div class="company-meta">
-                                <h3 class="company-name">Kapital Kapslock</h3>
-                                <p class="company-role">Software Developer &amp; Scrum Master</p>
-                                <span class="company-duration">Nov 2024 - Apr 2026</span>
+        <!-- Professional Experience Section -->
+        <section id="experience" class="experience-section">
+            <div class="section-header">
+                <span class="section-tag">CAREER PATH</span>
+                <h2 class="section-title">Professional Experience</h2>
+                <div class="title-bar"></div>
+                <p class="section-subtitle">Real-world production engineering, solo product architecture, and Scrum leadership.</p>
+            </div>
+
+            <div class="experience-timeline">
+                <!-- Company 1: Kapiital Kapslock -->
+                <div class="company-block">
+                    <div class="company-header-card">
+                        <div class="company-main-info">
+                            <div class="company-logo-badge">KK</div>
+                            <div>
+                                <h3 class="company-title">Kapiital Kapslock</h3>
+                                <p class="company-subtitle">Chennai, Tamil Nadu, India • Junior Software Developer</p>
                             </div>
+                        </div>
+                        <div class="company-tenure-badge">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            <span>Nov 2024 – Apr 2026 (1.6 Years)</span>
                         </div>
                     </div>
 
-                    <div class="experience-details">
-                        <!-- Project Milestone 1 -->
-                        <div class="milestone-card">
-                            <div class="milestone-header">
-                                <span class="milestone-badge angular">AngularJS</span>
-                                <h4 class="milestone-title">SquareNow (AngularJS Portal)</h4>
+                    <div class="milestones-container">
+                        <!-- Milestone 1: Solo Full-Stack Developer KeyHR -->
+                        <div class="milestone-card featured-milestone">
+                            <div class="milestone-top">
+                                <div class="milestone-badge-row">
+                                    <span class="role-chip solo-chip">Solo Full-Stack Developer</span>
+                                    <span class="date-chip">Jan 2026 – Apr 2026</span>
+                                </div>
+                                <h4 class="milestone-role-title">KeyHR: Enterprise Cross-Platform Workforce Management</h4>
+                                <p class="milestone-summary">
+                                    Owned the complete KeyHR enterprise product end-to-end as the sole developer in 3 months—architecting and delivering the React web portal, React Native mobile app, PHP REST backend, and MySQL database.
+                                </p>
                             </div>
-                            <p class="milestone-desc">Debugged and resolved critical issues within the core onboarding
-                                and credit processing workflows, improving interface reliability and agent registration
-                                speeds.</p>
+                            <ul class="milestone-bullets">
+                                <li>
+                                    <span class="bullet-icon">▹</span>
+                                    <span><strong>Complete Solo Architecture:</strong> Designed and implemented the full database schema, REST API specifications, and cross-platform mobile navigation from initial requirements to production deployment.</span>
+                                </li>
+                                <li>
+                                    <span class="bullet-icon">▹</span>
+                                    <span><strong>Real-Time Geolocation Tracking:</strong> Built background location tracking with React Native APIs, streaming field officer check-ins, route histories, and status updates directly to the web administrative dashboard.</span>
+                                </li>
+                                <li>
+                                    <span class="bullet-icon">▹</span>
+                                    <span><strong>Automated Payroll &amp; KPI Engine:</strong> Built dynamic analytics dashboards for attendance, leave approvals, birthdays, and work anniversaries; created an automated payroll calculation module that <strong>reduced manual HR processing time by 80%</strong>.</span>
+                                </li>
+                                <li>
+                                    <span class="bullet-icon">▹</span>
+                                    <span><strong>Security &amp; Performance:</strong> Secured all API payloads using JWT response encryption and salted password hashing for robust authentication; improved database response times via SQL query redesign and indexing.</span>
+                                </li>
+                            </ul>
+                            <div class="milestone-tech-stack">
+                                <span class="tech-tag">React.js</span>
+                                <span class="tech-tag">React Native</span>
+                                <span class="tech-tag">PHP (Fat-Free)</span>
+                                <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">JWT Encryption</span>
+                                <span class="tech-tag">Geolocation APIs</span>
+                            </div>
                         </div>
 
-                        <!-- Project Milestone 2 -->
+                        <!-- Milestone 2: Scrum Master & Lead, SquareNow TypeScript Rebuild -->
                         <div class="milestone-card">
-                            <div class="milestone-header">
-                                <span class="milestone-badge react">React JS</span>
-                                <h4 class="milestone-title">SquareNow (React JS Redesign)</h4>
+                            <div class="milestone-top">
+                                <div class="milestone-badge-row">
+                                    <span class="role-chip scrum-chip">Scrum Master &amp; Lead</span>
+                                    <span class="date-chip">SquareNow Rebuild</span>
+                                </div>
+                                <h4 class="milestone-role-title">SquareNow TypeScript Rebuild &amp; Angular-to-React Migration</h4>
+                                <p class="milestone-summary">
+                                    Led the agile development team through comprehensive QA cycles while managing sprint delivery, removing technical blockers, and executing a core framework migration.
+                                </p>
                             </div>
-                            <p class="milestone-desc">Collaborated with cross-functional development teams to build
-                                dynamic, reusable dashboard modules matching strict business requirements and user
-                                flows.</p>
+                            <ul class="milestone-bullets">
+                                <li>
+                                    <span class="bullet-icon">▹</span>
+                                    <span><strong>Agile Sprint Management:</strong> Managed Jira sprint boards, delegated engineering tasks, and tracked velocity across development and QA teams to maintain strict release schedules.</span>
+                                </li>
+                                <li>
+                                    <span class="bullet-icon">▹</span>
+                                    <span><strong>Angular-to-React Migration:</strong> Spearheaded the frontend framework migration, optimizing DOM rendering and API payload caching to dramatically reduce page load times on core financial screens.</span>
+                                </li>
+                                <li>
+                                    <span class="bullet-icon">▹</span>
+                                    <span><strong>Mobile Feature Delivery:</strong> Shipped brand-new loan modules on the SquareNow React Native app (including the Auto Loan module) while guaranteeing backwards compatibility with the existing platform.</span>
+                                </li>
+                            </ul>
+                            <div class="milestone-tech-stack">
+                                <span class="tech-tag">TypeScript</span>
+                                <span class="tech-tag">React.js</span>
+                                <span class="tech-tag">React Native</span>
+                                <span class="tech-tag">Jira / Agile</span>
+                                <span class="tech-tag">Cross-Platform QA</span>
+                            </div>
                         </div>
 
-                        <!-- Project Milestone 3 -->
+                        <!-- Milestone 3: Full-Stack Developer, SquareNow Fintech Platform -->
                         <div class="milestone-card">
-                            <div class="milestone-header">
-                                <span class="milestone-badge ts">TypeScript</span>
-                                <h4 class="milestone-title">SquareNow TypeScript (Admin Console) &mdash; Scrum Master
-                                </h4>
+                            <div class="milestone-top">
+                                <div class="milestone-badge-row">
+                                    <span class="role-chip fullstack-chip">Full-Stack Developer</span>
+                                    <span class="date-chip">SquareNow Fintech</span>
+                                </div>
+                                <h4 class="milestone-role-title">SquareNow Fintech Loan &amp; Savings Platform (React &amp; PHP)</h4>
+                                <p class="milestone-summary">
+                                    Engineered core credit-processing and loan lifecycle modules across the React frontend and PHP backend for active fintech users.
+                                </p>
                             </div>
-                            <p class="milestone-desc">Led the end-to-end development of the new type-safe loan
-                                administration panel. Acted as Scrum Master for a team of 4, coordinating task
-                                delegation, sprint tracking, and testing phases using Jira.</p>
+                            <ul class="milestone-bullets">
+                                <li>
+                                    <span class="bullet-icon">▹</span>
+                                    <span><strong>Multi-Product Loan Modules:</strong> Developed full-stack modules for Auto Loan, Microfinance (MFI), Business Loan, Gold Loan, and Savings products handling end-to-end user workflows.</span>
+                                </li>
+                                <li>
+                                    <span class="bullet-icon">▹</span>
+                                    <span><strong>Redux State Architecture:</strong> Centralized state management using Redux across the web frontend, eliminating synchronization defects in a multi-module enterprise codebase.</span>
+                                </li>
+                                <li>
+                                    <span class="bullet-icon">▹</span>
+                                    <span><strong>Data Encryption &amp; Promotion:</strong> Implemented JWT payload encryption for all financial endpoints to safeguard sensitive applicant information; promoted to the core team after clearing critical backlogs.</span>
+                                </li>
+                            </ul>
+                            <div class="milestone-tech-stack">
+                                <span class="tech-tag">React.js</span>
+                                <span class="tech-tag">Redux</span>
+                                <span class="tech-tag">PHP REST APIs</span>
+                                <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">JWT Security</span>
+                            </div>
                         </div>
 
-                        <!-- Project Milestone 4 -->
+                        <!-- Milestone 4: Frontend Developer, SquareNow AngularJS -->
                         <div class="milestone-card">
-                            <div class="milestone-header">
-                                <span class="milestone-badge keyhr">Full Stack</span>
-                                <h4 class="milestone-title">KeyHR (Web &amp; Mobile) &mdash; Solo Developer</h4>
+                            <div class="milestone-top">
+                                <div class="milestone-badge-row">
+                                    <span class="role-chip angular-chip">Frontend Developer</span>
+                                    <span class="date-chip">SquareNow (AngularJS)</span>
+                                </div>
+                                <h4 class="milestone-role-title">Production Stability &amp; Logic Mapping</h4>
+                                <p class="milestone-summary">
+                                    Resolved critical blockers on the live fintech platform and mapped full business workflows to prepare for subsequent platform rebuilds.
+                                </p>
                             </div>
-                            <p class="milestone-desc">Independently architected and implemented this comprehensive
-                                workforce tracking platform from scratch. Designed the Node/PostgreSQL backend and built
-                                the React/React Native frontend clients, implementing real-time geolocation boundaries,
-                                automated payroll schedules, and admin dashboard panels.</p>
+                            <ul class="milestone-bullets">
+                                <li>
+                                    <span class="bullet-icon">▹</span>
+                                    <span><strong>Production Bug Resolution:</strong> Identified and resolved high-severity UI and API integration bugs on the live AngularJS and PHP portal, preventing drop-offs in agent onboarding.</span>
+                                </li>
+                                <li>
+                                    <span class="bullet-icon">▹</span>
+                                    <span><strong>End-to-End Business Logic Mapping:</strong> Mapped complete financial and authorization logic across UI controllers, PHP REST endpoints, and MySQL tables, establishing foundation for new feature development.</span>
+                                </li>
+                            </ul>
+                            <div class="milestone-tech-stack">
+                                <span class="tech-tag">AngularJS</span>
+                                <span class="tech-tag">PHP</span>
+                                <span class="tech-tag">REST APIs</span>
+                                <span class="tech-tag">MySQL</span>
+                            </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="company-card">
-                    <div class="company-header">
-                        <div class="company-logo-area">
-                            <div class="company-logo-placeholder">BND</div>
-                            <div class="company-meta">
-                                <h3 class="company-name">BuildNextDev</h3>
-                                <p class="company-role">Software Developer (Freelance)</p>
-                                <span class="company-duration">May 2026 - Present</span>
+                <!-- Company 2: Freelance / Client Project -->
+                <div class="company-block">
+                    <div class="company-header-card">
+                        <div class="company-main-info">
+                            <div class="company-logo-badge freelance-badge">BN</div>
+                            <div>
+                                <h3 class="company-title">BuildNexHR Portal</h3>
+                                <p class="company-subtitle">Freelance Client Engagement • Full-Stack Developer</p>
                             </div>
+                        </div>
+                        <div class="company-tenure-badge">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            <span>Apr 2026 – Aug 2026</span>
                         </div>
                     </div>
 
-
-                    <div class="experience-details">
-                        <!-- Project Milestone 1 -->
+                    <div class="milestones-container">
                         <div class="milestone-card">
-                            <div class="milestone-header">
-                                <span class="milestone-badge angular">TypeScript</span>
-                                <h4 class="milestone-title">BuildNextHR - Student Portal</h4>
+                            <div class="milestone-top">
+                                <div class="milestone-badge-row">
+                                    <span class="role-chip freelance-chip">Full-Stack Freelance</span>
+                                    <span class="date-chip">Apr 2026 – Aug 2026</span>
+                                </div>
+                                <h4 class="milestone-role-title">BuildNexHR: Unified Student &amp; Academic Management Portal</h4>
+                                <p class="milestone-summary">
+                                    Developed a responsive student tracking and institutional portal for real-time attendance, semester academic histories, and student discipline records.
+                                </p>
                             </div>
-                            <p class="milestone-desc">Student portal to manage attendance, academic records, and
-                                disciplinary records, semester-wise subject with pass/fail status tracking system.
-                            </p>
+                            <ul class="milestone-bullets">
+                                <li>
+                                    <span class="bullet-icon">▹</span>
+                                    <span><strong>Academic &amp; Attendance Tracking:</strong> Designed a unified dashboard for tracking student presence, attendance percentages, and disciplinary flags.</span>
+                                </li>
+                                <li>
+                                    <span class="bullet-icon">▹</span>
+                                    <span><strong>Semester Subject Grading:</strong> Implemented semester-wise subject tracking with automated pass/fail calculations connected to Express.js REST APIs and MySQL.</span>
+                                </li>
+                                <li>
+                                    <span class="bullet-icon">▹</span>
+                                    <span><strong>Extracurricular Records:</strong> Built an achievement tracking portal for academic awards, athletic achievements, and extracurricular milestones.</span>
+                                </li>
+                            </ul>
+                            <div class="milestone-tech-stack">
+                                <span class="tech-tag">React.js</span>
+                                <span class="tech-tag">React Native</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">Express.js</span>
+                                <span class="tech-tag">MySQL</span>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Projects Section -->
-        <section id="projects">
-            <h2 class="section-title">PROJECTS</h2>
+        <!-- Featured Projects Showcase Section -->
+        <section id="projects" class="projects-section">
+            <div class="section-header">
+                <span class="section-tag">PORTFOLIO</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="title-bar"></div>
+                <p class="section-subtitle">Real-world enterprise solutions, fintech engines, and cross-platform mobile apps.</p>
+            </div>
+
+            <!-- Project Filter Controls -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+                <button class="filter-btn" data-filter="fintech">Fintech</button>
+                <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+            </div>
+
             <div class="projects-grid">
-                <!-- Card 1 -->
-                <a href="https://agent.squarenow.in/#!/Login" target="_blank" rel="noopener noreferrer"
-                    class="project-card">
-                    <div>
-                        <h3 class="project-title">SquareNow</h3>
-                        <p class="project-desc">A professional fintech agent onboarding portal focused on managing loan
-                            lifecycles and registration flows.</p>
+                <!-- Project 1: KeyHR Enterprise Platform -->
+                <article class="project-card-item" data-category="fullstack mobile">
+                    <div class="project-card-header">
+                        <div class="project-category-badge hr-tag">Enterprise HR • Solo Product</div>
+                        <div class="project-links-row">
+                            <a href="https://admin.kyehr.com/auth-pages/login" target="_blank" rel="noopener noreferrer" class="icon-link" title="Visit Live Admin Portal">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
                     </div>
-                    <span class="project-tech-badge">AngularJS</span>
-                </a>
+                    <h3 class="project-title">KeyHR: Cross-Platform HR Management System</h3>
+                    <p class="project-description">
+                        Complete enterprise workforce management ecosystem architected single-handedly from scratch. Includes an administrative React web dashboard, a React Native mobile client for field officers, a lightweight PHP backend, and MySQL database.
+                    </p>
+                    <ul class="project-feature-list">
+                        <li>Real-time field officer GPS tracking &amp; location streaming</li>
+                        <li>Automated payroll engine reducing manual processing time by 80%</li>
+                        <li>Analytics dashboard for check-ins, leave requests, and anniversaries</li>
+                        <li>Encrypted REST API payloads using JWT for secure data transmission</li>
+                    </ul>
+                    <div class="project-tech-badges">
+                        <span>React</span>
+                        <span>React Native</span>
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                        <span>Geolocation API</span>
+                        <span>JWT</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://admin.kyehr.com/auth-pages/login" target="_blank" rel="noopener noreferrer" class="project-cta-link">
+                            <span>Open Web Admin</span>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
 
-                <!-- Card 2 -->
-                <a href="https://agentnew.squarenow.in/" target="_blank" rel="noopener noreferrer" class="project-card">
-                    <div>
-                        <h3 class="project-title">SquareNow</h3>
-                        <p class="project-desc">Modern redesign of the agent dashboard utilizing React for streamlined
-                            component reusability and fast load speeds.</p>
+                <!-- Project 2: SquareNow TypeScript Admin -->
+                <article class="project-card-item" data-category="fintech fullstack">
+                    <div class="project-card-header">
+                        <div class="project-category-badge fintech-tag">Fintech • Type-Safe Admin</div>
+                        <div class="project-links-row">
+                            <a href="https://auto.squarenow.in/auth-pages/login" target="_blank" rel="noopener noreferrer" class="icon-link" title="Visit TypeScript Portal">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
                     </div>
-                    <span class="project-tech-badge">React JS</span>
-                </a>
+                    <h3 class="project-title">SquareNow: Type-Safe Auto Loan Platform</h3>
+                    <p class="project-description">
+                        Production credit &amp; auto-loan administration portal built with strict TypeScript and React. Re-architected for high reliability, fast rendering, and ironclad type safety across complex loan approvals.
+                    </p>
+                    <ul class="project-feature-list">
+                        <li>Migrated from AngularJS to high-performance React &amp; TypeScript</li>
+                        <li>Streamlined multi-step credit verification and auto-loan assessment</li>
+                        <li>JWT payload encryption preventing payload tampering</li>
+                        <li>Optimized database queries and indexing for rapid data retrieval</li>
+                    </ul>
+                    <div class="project-tech-badges">
+                        <span>TypeScript</span>
+                        <span>React.js</span>
+                        <span>Redux</span>
+                        <span>PHP REST</span>
+                        <span>MySQL</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://auto.squarenow.in/auth-pages/login" target="_blank" rel="noopener noreferrer" class="project-cta-link">
+                            <span>Visit Loan Portal</span>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
 
-                <!-- Card 3 -->
-                <a href="https://auto.squarenow.in/auth-pages/login" target="_blank" rel="noopener noreferrer"
-                    class="project-card">
-                    <div>
-                        <h3 class="project-title">SquareNow</h3>
-                        <p class="project-desc">A highly robust and secure type-safe credit/loan processing
-                            administration app built using TypeScript.</p>
+                <!-- Project 3: SquareNow React Agent Portal -->
+                <article class="project-card-item" data-category="fintech">
+                    <div class="project-card-header">
+                        <div class="project-category-badge fintech-tag">Fintech • Agent Web Portal</div>
+                        <div class="project-links-row">
+                            <a href="https://agentnew.squarenow.in/" target="_blank" rel="noopener noreferrer" class="icon-link" title="Visit React Agent Portal">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
                     </div>
-                    <span class="project-tech-badge">TypeScript</span>
-                </a>
+                    <h3 class="project-title">SquareNow: React Agent Dashboard Redesign</h3>
+                    <p class="project-description">
+                        Modern redesign of the SquareNow field agent dashboard utilizing React and Redux for dynamic component reusability, modular layout, and lightning-fast page transitions.
+                    </p>
+                    <ul class="project-feature-list">
+                        <li>Unified loan modules: Auto, MFI, Business, Gold, and Savings</li>
+                        <li>Centralized Redux state management removing desynchronization issues</li>
+                        <li>Real-time agent onboarding and loan portfolio monitoring</li>
+                        <li>Seamless integration with backend financial services</li>
+                    </ul>
+                    <div class="project-tech-badges">
+                        <span>React.js</span>
+                        <span>Redux</span>
+                        <span>JavaScript ES6+</span>
+                        <span>CSS3</span>
+                        <span>REST API</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://agentnew.squarenow.in/" target="_blank" rel="noopener noreferrer" class="project-cta-link">
+                            <span>Open Agent Portal</span>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
 
-                <!-- Card 4 -->
-                <a href="https://play.google.com/store/apps/details?id=com.kapiitalkapslock.SquareNow&hl=en_IN&pli=1"
-                    target="_blank" rel="noopener noreferrer" class="project-card">
-                    <div>
-                        <h3 class="project-title">SquareNow Mobile App</h3>
-                        <p class="project-desc">Cross-platform mobile application supporting customer loan updates and
-                            field agent registration workflows.</p>
+                <!-- Project 4: SquareNow Mobile Application (Google Play) -->
+                <article class="project-card-item" data-category="mobile fintech">
+                    <div class="project-card-header">
+                        <div class="project-category-badge mobile-tag">Mobile App • Google Play</div>
+                        <div class="project-links-row">
+                            <a href="https://play.google.com/store/apps/details?id=com.kapiitalkapslock.SquareNow&hl=en_IN&pli=1" target="_blank" rel="noopener noreferrer" class="icon-link" title="View on Google Play">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                </svg>
+                            </a>
+                        </div>
                     </div>
-                    <span class="project-tech-badge">React Native</span>
-                </a>
+                    <h3 class="project-title">SquareNow Mobile App (React Native)</h3>
+                    <p class="project-description">
+                        Cross-platform mobile application supporting customer loan updates and field agent registration workflows, published on the Google Play Store.
+                    </p>
+                    <ul class="project-feature-list">
+                        <li>Shipped Auto Loan module with multi-step form validation flows</li>
+                        <li>Cross-platform QA across Android and iOS environments</li>
+                        <li>Encrypted API payloads safeguarding financial customer data</li>
+                        <li>Offline-resilient workflows for field agents in low-connectivity areas</li>
+                    </ul>
+                    <div class="project-tech-badges">
+                        <span>React Native</span>
+                        <span>Expo</span>
+                        <span>Android</span>
+                        <span>iOS</span>
+                        <span>REST APIs</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://play.google.com/store/apps/details?id=com.kapiitalkapslock.SquareNow&hl=en_IN&pli=1" target="_blank" rel="noopener noreferrer" class="project-cta-link">
+                            <span>View on Google Play</span>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
 
-                <!-- Card 5 -->
-                <a href="https://admin.kyehr.com/auth-pages/login" target="_blank" rel="noopener noreferrer"
-                    class="project-card">
-                    <div>
-                        <h3 class="project-title">KeyHR</h3>
-                        <p class="project-desc">Workforce management platform featuring automated payroll modules and
-                            live admin management panels.</p>
+                <!-- Project 5: SquareNow AngularJS Portal -->
+                <article class="project-card-item" data-category="fintech">
+                    <div class="project-card-header">
+                        <div class="project-category-badge fintech-tag">Fintech • Legacy Portal</div>
+                        <div class="project-links-row">
+                            <a href="https://agent.squarenow.in/#!/Login" target="_blank" rel="noopener noreferrer" class="icon-link" title="View AngularJS Portal">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
                     </div>
-                    <span class="project-tech-badge">TypeScript</span>
-                </a>
+                    <h3 class="project-title">SquareNow: Agent Onboarding Portal</h3>
+                    <p class="project-description">
+                        Fintech agent onboarding and credit processing portal. Fixed high-priority production bugs, mapped architectural workflows, and laid the groundwork for modernization.
+                    </p>
+                    <ul class="project-feature-list">
+                        <li>Resolved critical production bugs on live agent onboarding paths</li>
+                        <li>Documented full data flow across Angular, PHP, and MySQL</li>
+                        <li>Supported loan lifecycle and KYC verification procedures</li>
+                    </ul>
+                    <div class="project-tech-badges">
+                        <span>AngularJS</span>
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                        <span>Bootstrap</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://agent.squarenow.in/#!/Login" target="_blank" rel="noopener noreferrer" class="project-cta-link">
+                            <span>View Onboarding Portal</span>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
 
-                <!-- Card 6 -->
-                <a href="#" class="project-card">
-                    <div>
-                        <h3 class="project-title">KeyHR Mobile App</h3>
-                        <p class="project-desc">Real-time workforce tracking mobile client with geolocation boundaries
-                            and daily attendance check-ins.</p>
+                <!-- Project 6: BuildNexHR Student Management Portal -->
+                <article class="project-card-item" data-category="fullstack mobile">
+                    <div class="project-card-header">
+                        <div class="project-category-badge edtech-tag">EdTech • Freelance</div>
+                        <div class="project-links-row">
+                            <span class="status-pill-small">Freelance</span>
+                        </div>
                     </div>
-                    <span class="project-tech-badge">React Native</span>
-                </a>
-
-                <!-- Card 7 -->
-                <a href="#" class="project-card">
-                    <div>
-                        <h3 class="project-title">BuildNextHr - Student Management</h3>
-                        <p class="project-desc">Real-time student records and activities Live Track management.</p>
+                    <h3 class="project-title">BuildNexHR: Student Management Portal</h3>
+                    <p class="project-description">
+                        Freelance full-stack institutional portal managing student attendance records, academic performance, semester-wise subjects, and extracurricular achievements.
+                    </p>
+                    <ul class="project-feature-list">
+                        <li>Semester-wise subject progress and automated pass/fail calculations</li>
+                        <li>Express.js REST APIs connected to relational MySQL storage</li>
+                        <li>Tracking module for extracurricular and sports milestones</li>
+                    </ul>
+                    <div class="project-tech-badges">
+                        <span>React</span>
+                        <span>React Native</span>
+                        <span>Node.js</span>
+                        <span>Express.js</span>
+                        <span>MySQL</span>
                     </div>
-                    <span class="project-tech-badge">TypeScript</span>
-                </a>
-
-                <!-- Card 8 -->
-                <!-- <a href="#" class="project-card">
-                    <div>
-                        <h3 class="project-title">Expense Tracker</h3>
-                        <p class="project-desc">A mobile budget tracker enabling quick expense logs, monthly
-                            calculations, and categories monitoring.</p>
+                    <div class="project-footer">
+                        <span class="project-status-note">Deployed for Client Operations</span>
                     </div>
-                    <span class="project-tech-badge">React Native</span>
-                </a> -->
-
-                <!-- Card 9 -->
-                <!-- <a href="#" class="project-card">
-                    <div>
-                        <h3 class="project-title">CampusID</h3>
-                        <p class="project-desc">A integrated student profile verification and campus check-in scanning
-                            application.</p>
-                    </div>
-                    <span class="project-tech-badge">Web / Mobile</span>
-                </a> -->
+                </article>
             </div>
         </section>
 
-        <!-- Education Section -->
-        <section id="education">
-            <h2 class="section-title">EDUCATION</h2>
-            <div class="education-timeline-wrapper">
-                <div class="timeline-line">
-                    <div class="timeline-progress"></div>
+        <!-- Education & Certifications Section -->
+        <section id="education" class="education-section">
+            <div class="section-header">
+                <span class="section-tag">CREDENTIALS</span>
+                <h2 class="section-title">Education &amp; Certifications</h2>
+                <div class="title-bar"></div>
+                <p class="section-subtitle">Academic foundations and professional technical certifications.</p>
+            </div>
+
+            <div class="education-grid">
+                <!-- Academic Degree Card -->
+                <div class="edu-card degree-card">
+                    <div class="edu-card-top">
+                        <div class="edu-icon-box">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                            </svg>
+                        </div>
+                        <div class="edu-badge-tag">Academic Degree</div>
+                    </div>
+                    <span class="edu-period">Nov 2020 – May 2024</span>
+                    <h3 class="edu-title">Bachelor of Engineering (B.E.)</h3>
+                    <h4 class="edu-field">Mechanical Engineering</h4>
+                    <p class="edu-institution">University College of Engineering, Kanchipuram</p>
+                    <p class="edu-location">Tamil Nadu, India (Anna University Campus)</p>
+                    <div class="edu-meta-row">
+                        <span class="gpa-pill">CGPA: 7.80 / 10.0</span>
+                        <span class="status-pill-green">Completed</span>
+                    </div>
+                    <p class="edu-notes">
+                        Built strong analytical thinking, mathematical modeling, and structured engineering foundations that translated into modern software architecture.
+                    </p>
                 </div>
 
-                <div class="timeline-items">
-                    <!-- Education 1 -->
-                    <div class="timeline-item left">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-card">
-                            <span class="education-date">Nov 2020 - May 2024</span>
-                            <h3 class="education-inst">University College of Engineering Kanchipuram</h3>
-                            <p class="education-desc">B.E. Mechanical Engineering</p>
-                            <div class="education-badge">CGPA: 7.81</div>
-                            <div class="education-badge completed">Completed</div>
+                <!-- Certifications Column -->
+                <div class="certifications-column">
+                    <!-- Cert 1: Java Full-Stack -->
+                    <div class="edu-card cert-card">
+                        <div class="edu-card-top">
+                            <div class="edu-icon-box cert-color">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="16 18 22 12 16 6"></polyline>
+                                    <polyline points="8 6 2 12 8 18"></polyline>
+                                </svg>
+                            </div>
+                            <div class="edu-badge-tag">Full-Stack Certification</div>
                         </div>
+                        <span class="edu-period">Mar 2024 – Nov 2024</span>
+                        <h3 class="edu-title">Java Full-Stack Developer Certificate</h3>
+                        <p class="edu-institution">QSpiders Software Training Institute, Chennai</p>
+                        <div class="edu-meta-row">
+                            <span class="status-pill-green">Certified</span>
+                        </div>
+                        <p class="edu-notes">
+                            Comprehensive training covering Core Java, OOP principles, SQL database design, JDBC, frontend development, and web application lifecycle.
+                        </p>
                     </div>
 
-                    <!-- Education 2 -->
-                    <div class="timeline-item right">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-card">
-                            <span class="education-date">Mar 2024 - May 2025</span>
-                            <h3 class="education-inst">QSpiders Software Training Institute</h3>
-                            <span class="education-location">Vadapalani, Chennai</span>
-                            <p class="education-desc">Java Full Stack Developer Course Completion</p>
-                            <div class="education-badge completed">Completed</div>
+                    <!-- Cert 2: PortSwigger Web Security -->
+                    <div class="edu-card cert-card">
+                        <div class="edu-card-top">
+                            <div class="edu-icon-box security-cert-color">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                </svg>
+                            </div>
+                            <div class="edu-badge-tag">Security &amp; Pentesting</div>
                         </div>
+                        <span class="edu-period">Sep 2026 – Present</span>
+                        <h3 class="edu-title">Web Security Academy</h3>
+                        <p class="edu-institution">PortSwigger (Online, Self-Paced)</p>
+                        <div class="edu-meta-row">
+                            <span class="status-pill-purple">In Progress / Continuous Learning</span>
+                        </div>
+                        <p class="edu-notes">
+                            Advanced practical labs on web application security, authorization flaws, API payload vulnerabilities, SQL injection defenses, and secure code architecture.
+                        </p>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- Contact Section -->
-        <section id="contact">
-            <h2 class="section-title">CONTACT ME</h2>
-            <div class="contact-container">
-                <p class="contact-intro">Let's collaborate on building high-performance, user-centric web and mobile
-                    solutions. Get in touch with me directly through any of these platforms:</p>
-                <div class="contact-links">
-                    <a href="https://www.linkedin.com/in/sabarinathan-k-a8699a28a" target="_blank"
-                        rel="noopener noreferrer" class="contact-item linkedin">
-                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
-                            <path
-                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
-                        </svg>
-                        LinkedIn
-                    </a>
-                    <a href="mailto:sabarisrgreen2610@gmail.com" class="contact-item email">
-                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
-                            viewBox="0 0 24 24">
-                            <path
-                                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                        </svg>
-                        sabarisrgreen2610@gmail.com
-                    </a>
-                    <a href="tel:+919597196473" class="contact-item phone">
-                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
-                            viewBox="0 0 24 24">
-                            <path
-                                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-                        </svg>
-                        +91 9597196473
-                    </a>
-                    <a href="SABARINATHAN_K.pdf" download="SABARINATHAN_K.pdf" class="contact-item resume">
-                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
-                            viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-                        </svg>
-                        Resume
-                    </a>
+        <section id="contact" class="contact-section">
+            <div class="section-header">
+                <span class="section-tag">GET IN TOUCH</span>
+                <h2 class="section-title">Contact Me</h2>
+                <div class="title-bar"></div>
+                <p class="section-subtitle">Open for full-time full-stack engineering roles, frontend development, and tech collaborations.</p>
+            </div>
+
+            <div class="contact-card-wrapper">
+                <div class="contact-intro-box">
+                    <h3 class="contact-heading">Let's Build Something Exceptional</h3>
+                    <p class="contact-subtext">
+                        Whether you are looking to build a high-performance web product, a cross-platform React Native mobile app, or need a developer with proven full-stack ownership and agile velocity, feel free to reach out directly.
+                    </p>
+                </div>
+
+                <div class="contact-methods-grid">
+                    <!-- Email Card -->
+                    <div class="contact-method-card">
+                        <div class="contact-card-top">
+                            <div class="method-icon-box email-bg">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                </svg>
+                            </div>
+                            <div class="method-details">
+                                <span class="method-label">Direct Email</span>
+                                <a href="mailto:sabarisrgreen2610@gmail.com" class="method-value">sabarisrgreen2610@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="method-actions">
+                            <a href="mailto:sabarisrgreen2610@gmail.com" class="btn btn-sm btn-primary">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                                <span>Send Email</span>
+                            </a>
+                            <button class="btn btn-sm btn-outline copy-btn" id="copy-email-btn" data-copy="sabarisrgreen2610@gmail.com" title="Copy email address">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                </svg>
+                                <span class="copy-label">Copy</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Phone Card -->
+                    <div class="contact-method-card">
+                        <div class="contact-card-top">
+                            <div class="method-icon-box phone-bg">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div class="method-details">
+                                <span class="method-label">Phone &amp; WhatsApp</span>
+                                <a href="tel:+919597196473" class="method-value">+91 95971 96473</a>
+                            </div>
+                        </div>
+                        <div class="method-actions">
+                            <a href="tel:+919597196473" class="btn btn-sm btn-outline">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                                <span>Call Now</span>
+                            </a>
+                            <a href="https://wa.me/919597196473" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                <span>WhatsApp</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- LinkedIn Card -->
+                    <div class="contact-method-card">
+                        <div class="contact-card-top">
+                            <div class="method-icon-box linkedin-bg">
+                                <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                                </svg>
+                            </div>
+                            <div class="method-details">
+                                <span class="method-label">LinkedIn Profile</span>
+                                <a href="https://linkedin.com/in/sabarinathan-k-a8699a28a" target="_blank" rel="noopener noreferrer" class="method-value">sabarinathan-k-a8699a28a</a>
+                            </div>
+                        </div>
+                        <div class="method-actions">
+                            <a href="https://linkedin.com/in/sabarinathan-k-a8699a28a" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                <span>Connect on LinkedIn</span>
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                                    <polyline points="7 7 17 7 17 17"></polyline>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Resume Download Card -->
+                    <div class="contact-method-card">
+                        <div class="contact-card-top">
+                            <div class="method-icon-box resume-bg">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                                </svg>
+                            </div>
+                            <div class="method-details">
+                                <span class="method-label">Official Resume</span>
+                                <span class="method-value">Sabarinathan_K_Resume.pdf</span>
+                            </div>
+                        </div>
+                        <div class="method-actions">
+                            <a href="Sabarinathan_K_Resume.pdf" download="Sabarinathan_K_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                                </svg>
+                                <span>Download PDF</span>
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
     </main>
-</body>
 
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <a href="#home" class="logo">
+                    <span class="logo-symbol">&lt;S/&gt;</span>
+                    <span class="logo-text">Sabarinathan<span class="logo-accent">.K</span></span>
+                </a>
+                <p class="footer-tagline">
+                    Full-Stack Developer • React, React Native, TypeScript, Node.js, PHP, Java, Spring Boot &amp; MySQL.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-right">
+                <a href="https://github.com/sabarinathan-k-26" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="GitHub">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+                    </svg>
+                </a>
+                <a href="https://linkedin.com/in/sabarinathan-k-a8699a28a" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="LinkedIn">
+                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                </a>
+                <a href="mailto:sabarisrgreen2610@gmail.com" class="footer-social-icon" aria-label="Email">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sabarinathan K. All rights reserved.</p>
+            <a href="#home" class="back-to-top" id="back-to-top" aria-label="Scroll back to top">
+                <span>Back to top</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="12" y1="19" x2="12" y2="5"></line>
+                    <polyline points="5 12 12 5 19 12"></polyline>
+                </svg>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Toast Notification for Copy -->
+    <div id="toast" class="toast" role="alert" aria-live="polite">Email copied to clipboard!</div>
+</body>
 </html>
