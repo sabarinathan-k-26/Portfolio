@@ -9,8 +9,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const roles = [
         "Full-Stack Developer",
         "React & React Native Engineer",
-        "Java & Spring Boot Developer",
-        "TypeScript & Node.js Specialist",
+        "TypeScript & Node.js Developer",
+        "PHP & MySQL Backend Engineer",
         "Fintech & HR Tech Builder",
         "Agile Scrum Master"
     ];
@@ -46,7 +46,7 @@ document.addEventListener('DOMContentLoaded', () => {
         let typeSpeed = isDeleting ? 35 : 85;
 
         if (!isDeleting && charIndex === currentRole.length) {
-            typeSpeed = 4000; // Hold on completed title for 4s
+            typeSpeed = 2400; // Hold on completed title
             isDeleting = true;
         } else if (isDeleting && charIndex === 0) {
             isDeleting = false;
